@@ -15,7 +15,9 @@ ENV/
 
 # Secrets - never commit
 .env
+.env.bak
 .streamlit/secrets.toml
+debug-*.log
 *.pem
 *.key
 
@@ -28,6 +30,7 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+.cursor/
 .cursor/plans/
 
 # Build
