@@ -411,4 +411,4 @@ Pull requests welcome. Please:
 
 Built by [n123tejaswini](https://github.com/n123tejaswini) for Skylark Drones.
 
-Powered by Streamlit, LangChain, Groq, and Google Gemi
+Powered by Streamlit, LangChain, Groq, and Google Gemini
